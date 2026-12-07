@@ -6,6 +6,9 @@ import { Link } from 'react-router-dom'
 type Appointment = {
   id: number
   masterName: string
+  clientName?: string
+  clientPhone?: string
+  clientEmail?: string
   serviceName: string
   startAt: string
   endAt: string
@@ -41,7 +44,6 @@ export function AccountPage() {
       </div>
       <div className="profile-strip">
         <div><span>Email</span><strong>{user?.email}</strong></div>
-        <div><span>Роль</span><strong>{user?.role}</strong></div>
       </div>
       {user?.role === 'USER' && (
         <div className="account-booking-action">
@@ -60,6 +62,14 @@ export function AccountPage() {
               <div>
                 <strong>{item.serviceName}</strong>
                 <span>{item.masterName}</span>
+                {user?.role === 'TATTOO_MASTER' && (
+                  <div className="client-details">
+                    <b>{item.clientName || 'Клиент не указан'}</b>
+                    {item.clientPhone && (
+                      <a href={`tel:${item.clientPhone}`}>{item.clientPhone}</a>
+                    )}
+                  </div>
+                )}
               </div>
               <time>{new Date(item.startAt).toLocaleString('ru-RU')}</time>
               <span className={`status ${item.status.toLowerCase()}`}>{item.status}</span>

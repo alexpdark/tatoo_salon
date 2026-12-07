@@ -8,6 +8,7 @@ type Master = {
   firstName: string
   lastName: string
   specialization?: string
+  experienceYears?: number
   photoUrl?: string
 }
 
@@ -177,6 +178,9 @@ export function BookingPage() {
                 )}
                 <strong>{master.firstName} {master.lastName}</strong>
                 <small>{master.specialization || 'Тату-мастер'}</small>
+                {master.experienceYears !== undefined && (
+                  <small>Опыт: {master.experienceYears} лет</small>
+                )}
               </button>
             ))}
           </div>

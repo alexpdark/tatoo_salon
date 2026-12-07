@@ -92,6 +92,10 @@
   background: #111114;
 }
 .master-card span { color: #a7a7af; }
+.master-description { margin: 10px 0 0; font-size: 13px; line-height: 1.45; }
+.master-contacts { display: grid; gap: 5px; margin-top: 12px; }
+.master-contacts a { color: #d7d7dc; font-size: 13px; text-decoration: none; }
+.master-contacts a:hover { color: #d7b46a; }
 .work-preview { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
 .work-preview figure { margin: 0; min-width: 0; }
 .work-preview img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; border: 1px solid #34343b; }
@@ -115,12 +119,13 @@
 .alert { border-radius: 8px; padding: 12px; margin-bottom: 14px; }
 .alert.error { background: #3a1719; color: #ffb5b5; border: 1px solid #713238; }
 .state { border: 1px dashed #34343b; border-radius: 12px; padding: 44px; color: #a7a7af; text-align: center; }
-.profile-strip { display: grid; grid-template-columns: repeat(2, 1fr); border: 1px solid #29292f; border-radius: 12px; margin-bottom: 32px; }
+.profile-strip { display: grid; grid-template-columns: 1fr; border: 1px solid #29292f; border-radius: 12px; margin-bottom: 32px; }
 .profile-strip div { display: grid; gap: 6px; padding: 20px; }
 .profile-strip span { color: #888890; }
 .account-booking-action { margin: 0 0 28px; }
 .client-details { display: grid; gap: 3px; margin-top: 8px; padding-top: 8px; border-top: 1px solid #29292f; }
 .client-details b { color: #ececef; font-size: 13px; }
+.client-details a { color: #d7b46a; font-size: 13px; text-decoration: none; }
 .client-details span { color: #a7a7af; font-size: 12px; }
 .aftercare-page { max-width: 980px; margin: 0 auto; }
 .aftercare-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }

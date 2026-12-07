@@ -20,6 +20,8 @@ type Master = {
   specialization?: string
   experienceYears?: number
   photoUrl?: string
+  phone?: string
+  email?: string
 }
 
 type Review = {
@@ -136,6 +138,13 @@ export function MastersPage() {
             <span>{item.specialization || 'Индивидуальные проекты'}</span>
             {item.experienceYears !== undefined && (
               <p>Опыт: {item.experienceYears} лет</p>
+            )}
+            {item.description && <p className="master-description">{item.description}</p>}
+            {(item.phone || item.email) && (
+              <div className="master-contacts">
+                {item.phone && <a href={`tel:${item.phone}`}>{item.phone}</a>}
+                {item.email && <a href={`mailto:${item.email}`}>{item.email}</a>}
+              </div>
             )}
             {portfolio[item.id]?.length > 0 && (
               <div className="work-preview">
